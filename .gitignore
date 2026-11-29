@@ -1,0 +1,20 @@
+# Environment & Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+chat_history.json
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
